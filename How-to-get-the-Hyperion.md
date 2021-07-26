@@ -1,0 +1,1 @@
+To Get the Hyperion type "/function hyperion:give_hyperion"
